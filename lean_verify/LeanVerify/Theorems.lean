@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms struthio_anchor_node_reentrancy_blocked
+#print axioms struthio_anchor_node_underpaid_rejected
+#print axioms struthio_anchor_node_zero_owner_rejected
+#print axioms struthio_anchor_node_mint_preserves_cap
+#print axioms struthio_anchor_node_mint_conserves_supply_diff
+end LeanVerify
